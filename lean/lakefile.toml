@@ -1,0 +1,10 @@
+name = "uav"
+defaultTargets = ["UAV"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "4181b62d11b03ae090f4f75518a02e224c26cd81"
+
+[[lean_lib]]
+name = "UAV"

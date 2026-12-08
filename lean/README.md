@@ -10,7 +10,7 @@ Mathlib is pinned in `lakefile.toml` (commit 4181b62d). Build: `lake exe cache g
 | Lemma 2.4(a),(b) | facing_not_shadow, back_in_shadow | Shadow |
 | Prop 3.2(a),(b) | freeJ_nonneg, freeJ_true, freeJ_mono_set | Functional |
 | Prop 3.3 | altitude_blind | Shadow |
-| Thm 4.4, fibre step E_1 | fibre_one_sided | Fibre |
+| Thm 4.3, fibre step E_1 | fibre_one_sided | Fibre |
 | Thm 5.1 | sharp_iff, sharp_of_gt | Sharp |
 | Thm 5.2 | stability | Sharp |
 | Cor 5.3(a) | freeJ_symmDiff, errors_returns | Functional |
@@ -28,7 +28,7 @@ Cor 6.1 is verified from the polygonal form of σ (sum over segments of weighted
 negative parts of affine functions); the passage from the line integral over Γ to that
 form is a change of variables along each segment.
 
-Not formalised: Prop 3.2(c), Prop 4.2, reduction of Thms 4.4 and 7.4 to fibres
+Not formalised: Prop 3.2(c), Prop 4.2, reduction of Thms 4.3 and 7.4 to fibres
 (collars, Fubini, junction estimates), Cor 5.3(b) beyond the stability step,
 Cor 5.3(c) (BV mollifier), Ex 5.5, Section 8.
 
@@ -40,7 +40,7 @@ Cor 5.3(c) (BV mollifier), Ex 5.5, Section 8.
   so the attainment of the maximum (upper semicontinuity of H) is not formalised.
 - Lemma 7.3: the face computation of the shadow polygon is formalised; the classification
   of its edges (facing, lateral through silhouette vertices, back images) is not.
-- Thms 4.4, 7.4, Cor 6.1, Cor 7.5: the leading terms are taken in the stated form (fibre
+- Thms 4.3, 7.4, Cor 6.1, Cor 7.5: the leading terms are taken in the stated form (fibre
   estimates and the polygonal sums); the reduction of the area integrals to these forms
   is not formalised.
 - Cor 5.3(a): the bound is proved with ∫_{Ỹ∆Y} w; the final step ≤ ‖w‖∞ |Ỹ∆Y| is omitted.

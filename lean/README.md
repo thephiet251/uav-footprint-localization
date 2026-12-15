@@ -9,7 +9,7 @@ Mathlib is pinned in `lakefile.toml` (commit 4181b62d). Build: `lake exe cache g
 | Sec 2.2, central projection (higher slices give larger images) | proj_ratio_strictMonoOn, proj_ratio_zero, norm_proj_sub | Projection |
 | Lemma 2.4(a),(b) | facing_not_shadow, back_in_shadow | Shadow |
 | Prop 3.2(a),(b) | freeJ_nonneg, freeJ_true, freeJ_mono_set | Functional |
-| Prop 3.3 | altitude_blind | Shadow |
+| Prop 3.3(b) | altitude_blind | Shadow |
 | Thm 4.3, fibre step E_1 | fibre_one_sided | Fibre |
 | Thm 5.1 | sharp_iff, sharp_of_gt | Sharp |
 | Thm 5.2 | stability | Sharp |
@@ -28,9 +28,9 @@ Cor 6.1 is verified from the polygonal form of σ (sum over segments of weighted
 negative parts of affine functions); the passage from the line integral over Γ to that
 form is a change of variables along each segment.
 
-Not formalised: Prop 3.2(c), Prop 4.2, reduction of Thms 4.3 and 7.4 to fibres
+Not formalised: Prop 3.2(c), Prop 3.3(a),(c), Prop 4.2, reduction of Thms 4.3 and 7.4 to fibres
 (collars, Fubini, junction estimates), Cor 5.3(b) beyond the stability step,
-Cor 5.3(c) (BV mollifier), Ex 5.5, Section 8.
+Cor 5.3(c) (BV mollifier), Ex 5.5, Cor 6.4, Remarks 5.6 and 7.7, Section 8.
 
 ## Fidelity notes (how the Lean statements relate to the paper)
 

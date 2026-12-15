@@ -201,6 +201,26 @@ for t in (0.5, 1.0, 2.0):
     Eh = homothety(E, P_STAR, (H_STAR + t) / H_STAR)
     Jh = Eh.intersection(K).area / (H_STAR + t)**2
     print(f"t = -{t:4.1f} (higher):  J = {Jh:.6e}")
+# Zeros far below h*: J(p*,h,phi*) = h*^{-2} |E cap Z_{p*,h*/h}(K)| vanishes
+# again once the scaled footprints have left the observed region.
+dK = K.distance(Point(*P_STAR))
+print(f"dist(p*,K) = {dK:.3f},  bound dist(p*,K)/tan(35 deg) = {dK / np.tan(FOV_HALF):.3f}")
+
+
+def J_alt(h):
+    return E.intersection(homothety(K, P_STAR, H_STAR / h)).area / H_STAR**2
+
+
+lo, hi = 1.0, H_STAR - Hmin - 1.0          # J(lo) = 0 < J(hi)
+for _ in range(60):
+    mid = 0.5 * (lo + hi)
+    if J_alt(mid) > 1e-12:
+        hi = mid
+    else:
+        lo = mid
+print(f"largest h below h*-Hmin with J = 0: {lo:.3f}")
+for h in (10.0, 19.0, 21.5, 22.0, 30.0, 45.0, 60.0):
+    print(f"h = {h:5.1f}:  J = {J_alt(h):.6e}")
 
 # ------------------------------------------- 6. stability under noise ----
 section("6. Stability: minimiser of perturbed J versus the bound 2 eta / c0")

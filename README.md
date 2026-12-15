@@ -8,7 +8,10 @@ Supplementary code for the paper
 ## Contents
 
 - `numerics/verify_free_space.py` — the synthetic scene of Section 8 and every
-  number quoted there (output in `numerics/results.txt`).
+  number quoted there except Table 4 (output in `numerics/results.txt`).
+- `numerics/verify_scan.py` — Table 4, discrete scans with bounded range noise
+  (output in `numerics/results_scan.txt`); it imports the scene from
+  `numerics/scene.py`, the first part of `verify_free_space.py` as a module.
 - `numerics/make_frames.py` — Figure 1 (frames and angles); `numerics/make_figure.py` — Figure 2 (the test scene).
 - `lean/` — Lean 4 / Mathlib formalisation of the geometric, algebraic and
   one-dimensional parts of the proofs (48 theorems, no `sorry`); see
@@ -21,6 +24,7 @@ Supplementary code for the paper
 pip install numpy scipy shapely matplotlib
 cd numerics
 python verify_free_space.py > results.txt
+python verify_scan.py > results_scan.txt
 python make_figure.py
 python make_frames.py
 ```

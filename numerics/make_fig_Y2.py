@@ -1,4 +1,4 @@
-"""Figure 3: the data set Y in the plane of bearings for two nearby positions,
+"""Figure 2: the data set Y in the plane of bearings for two nearby positions,
 the true one p* of Section 8 and p' = p* + (6, 0) m, same altitude and yaw.
 Each bearing is coloured by what its ray meets first; dashed, the footprint
 images (K - p)/h*.  In the right panel the thin black curve is the boundary of
@@ -78,21 +78,37 @@ for ax, im, p, title in zip(axes, imgs, (P_STAR, P2),
     ax.set_xlabel(r"$y_1$"); ax.set_ylabel(r"$y_2$")
     ax.set_xlim(-0.75, 0.75); ax.set_ylim(-0.75, 0.75); ax.set_aspect("equal")
     ax.set_title(title, fontsize=10)
+# panel (a): heights of the buildings and the contact set Gamma (visible wall bases)
+from shapely.geometry import LineString, MultiLineString, GeometryCollection
+from scene import E, K
+for V, H, j in prisms:
+    if j < 0:
+        continue
+    c = (V.mean(0) - P_STAR) / H_STAR
+    axes[0].text(c[0], c[1], f"{H:.0f} m", color="white", fontsize=7.5, ha="center", va="center")
+gam = E.boundary.intersection(K.boundary)
+segs = [gam] if isinstance(gam, LineString) else [q for q in getattr(gam, "geoms", []) if isinstance(q, LineString)]
+glen = 0.0
+for q in segs:
+    xy = (np.array(q.coords) - P_STAR) / H_STAR
+    axes[0].plot(xy[:, 0], xy[:, 1], color="#f5b700", lw=2.0, solid_capstyle="butt")
+    glen += q.length
+print(f"length of Gamma = {glen:.1f} m")
 # boundary of Y at p* over the right panel
 axes[1].contour(g, g, (imgs[0] == 0).astype(float), levels=[0.5], colors="k", linewidths=0.6)
 fig.legend(handles=[Patch(color="#cfe2f3", label=r"ground return ($Y$)"),
                     Patch(color="#6e6e6e", label="roof"),
                     Patch(color="#c0392b", label="wall"),
                     Patch(color="#111111", label="unmapped van"),
+                    Line2D([], [], color="#f5b700", lw=2.0, label=r"contact set $\Gamma$ in (a)"),
                     Line2D([], [], ls="--", color="0.4", label=r"footprint image $(K-p)/h^*$"),
                     Line2D([], [], color="k", lw=0.6, label=r"boundary of $Y$ at $p^*$ in (b)")],
-           loc="lower center", ncol=3, fontsize=7.5, frameon=False)
+           loc="lower center", ncol=4, fontsize=7.5, frameon=False)
 fig.tight_layout(rect=(0, 0.08, 1, 1))
 fig.savefig("fig_Y2.pdf"); fig.savefig("fig_Y2.png", dpi=140)
 
 # J(p', h*, phi*) exactly on polygons: area of the observed ground translated by
-# p' - p*, inside the footprints, divided by h*^2 (Section 8, text before Fig. 3)
+# p' - p*, inside the footprints, divided by h*^2 (Section 8, text before Fig. 2)
 from shapely import affinity
-from scene import E, K
 Jp = affinity.translate(E, *SHIFT).intersection(K).area
 print(f"J(p', h*, phi*) = {Jp / H_STAR**2:.4e}  ({Jp:.1f} m^2 of observed ground)")

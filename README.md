@@ -12,9 +12,10 @@ Supplementary code for the paper
 - `numerics/verify_scan.py` — Table 4, discrete scans with bounded range noise
   (output in `numerics/results_scan.txt`); it imports the scene from
   `numerics/scene.py`, the first part of `verify_free_space.py` as a module.
-- `numerics/make_frames.py` — Figure 1 (frames and angles); `numerics/make_figure.py` — Figure 2 (the test scene);
-  `numerics/make_fig_Y2.py` — Figure 3 (the data $Y$ in the plane of bearings) and the value
-  $J(p',h^*,\varphi^*)$ quoted before it.
+- `numerics/make_frames.py` — Figure 1 (frames and angles);
+  `numerics/make_fig_Y2.py` — Figure 2 (the data $Y$ in the plane of bearings, with the
+  heights and the contact set) and the value $J(p',h^*,\varphi^*)$ quoted before it;
+  `numerics/make_figure.py` — a top view of the test scene (not in the paper).
 - `lean/` — Lean 4 / Mathlib formalisation of the geometric, algebraic and
   one-dimensional parts of the proofs (48 theorems, no `sorry`); see
   `lean/README.md` for the correspondence with the statements of the paper and

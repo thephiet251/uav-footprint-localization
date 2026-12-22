@@ -1,0 +1,41 @@
+ 0  c0=2.08e-03  z* in True  R=0.185  evaluations=3832
+ 1  c0=4.02e-03  z* in True  R=0.157  evaluations=3456
+ 2  c0=2.15e-03  z* in True  R=0.137  evaluations=3344
+ 3  c0=3.03e-03  z* in True  R=0.160  evaluations=3592
+ 4  c0=2.10e-03  z* in True  R=0.217  evaluations=3800
+ 5  c0=1.52e-03  z* in True  R=0.231  evaluations=3584
+ 6  c0=3.24e-03  z* in True  R=0.209  evaluations=3504
+ 7  c0=3.00e-03  z* in True  R=0.182  evaluations=3440
+ 8  c0=1.70e-03  z* in True  R=0.214  evaluations=3640
+ 9  c0=1.57e-03  z* in True  R=0.211  evaluations=3712
+10  c0=3.63e-03  z* in True  R=0.212  evaluations=3568
+11  c0=3.26e-03  z* in True  R=0.214  evaluations=3504
+12  c0=2.75e-03  z* in True  R=0.158  evaluations=3528
+13  c0=1.97e-03  z* in True  R=0.254  evaluations=3736
+14  c0=4.28e-04  z* in True  R=0.289  evaluations=4544
+15  c0=1.92e-03  z* in True  R=0.249  evaluations=3928
+16  c0=4.89e-03  z* in True  R=0.214  evaluations=3464
+17  c0=6.03e-03  z* in True  R=0.192  evaluations=3448
+18  c0=4.40e-03  z* in True  R=0.178  evaluations=3504
+19  c0=2.41e-03  z* in True  R=0.296  evaluations=3648
+20  c0=3.91e-03  z* in True  R=0.210  evaluations=3672
+21  c0=2.99e-03  z* in True  R=0.184  evaluations=3520
+22  c0=4.19e-03  z* in True  R=0.178  evaluations=3584
+23  c0=2.73e-03  z* in True  R=0.215  evaluations=3752
+24  c0=2.42e-03  z* in True  R=0.160  evaluations=4216
+25  c0=2.92e-03  z* in True  R=0.184  evaluations=3520
+26  c0=2.89e-03  z* in True  R=0.136  evaluations=3432
+27  c0=1.44e-03  z* in True  R=0.265  evaluations=3856
+28  c0=5.65e-03  z* in True  R=0.195  evaluations=3504
+29  c0=2.87e-03  z* in True  R=0.183  evaluations=3488
+30  c0=3.10e-03  z* in True  R=0.195  evaluations=3576
+31  c0=4.93e-03  z* in True  R=0.198  evaluations=3480
+32  c0=2.68e-03  z* in True  R=0.136  evaluations=3560
+33  c0=2.91e-03  z* in True  R=0.208  evaluations=3464
+34  c0=5.30e-03  z* in True  R=0.136  evaluations=3408
+35  c0=3.27e-03  z* in True  R=0.147  evaluations=3360
+36  c0=4.56e-03  z* in True  R=0.191  evaluations=3536
+37  c0=2.52e-03  z* in True  R=0.251  evaluations=3600
+38  c0=3.88e-03  z* in True  R=0.147  evaluations=3504
+39  c0=3.12e-03  z* in True  R=0.147  evaluations=3432
+true pose kept in 40/40 scenes; R: median 0.193, quartiles 0.160 0.214, max 0.296; evaluations: median 3532, max 4544; rank correlation of R and c0: -0.42

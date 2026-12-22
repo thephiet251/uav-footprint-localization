@@ -1,4 +1,4 @@
-"""Discrete scan with bounded range noise, for the scene of Section 8.
+"""Discrete scan with bounded range noise, for the scene of Section 9.
 Rays on a square grid of bearings of step tan(dalpha) in the disc D; each ray
 gets its true first-hit range, plus noise uniform in [-drho, drho]; a return is
 classified as ground when |rho - h~ sqrt(1+|y|^2)| <= tau0, where h~ = max rho~/sqrt(1+|y|^2)
@@ -11,7 +11,7 @@ import numpy as np, shapely
 from shapely.geometry import Point
 from scene import BLOCKS, UNMAPPED, P_STAR, H_STAR, FOV_HALF, K, E, rigid
 
-C0 = 5.938e-3      # contact margin c0 of Section 8 (norm |.|_ell, ell = 10 m)
+C0 = 5.938e-3      # contact margin c0 of Section 9 (norm |.|_ell, ell = 10 m)
 ELL = 10.0
 R = np.tan(FOV_HALF)
 prisms = [(np.array(b.exterior.coords)[:-1], H) for b, H in BLOCKS + UNMAPPED]

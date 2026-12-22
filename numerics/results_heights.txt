@@ -1,0 +1,4 @@
+drho=0.0, tilt=0.0: pose error 0.062, sweeps 2, heights 30.18 17.75 23.85 12.18 40.03  errors +0.18 -0.25 -0.15 +0.18 +0.03
+drho=0.05, tilt=0.0: pose error 0.016, sweeps 2, heights 30.13 17.88 23.95 12.18 40.13  errors +0.13 -0.12 -0.05 +0.18 +0.13
+drho=0.2, tilt=0.0: pose error 0.034, sweeps 2, heights 30.33 17.98 24.10 12.35 40.23  errors +0.33 -0.02 +0.10 +0.35 +0.23
+drho=0.05, tilt=0.1: pose error 0.107, sweeps 2, heights 30.15 18.25 24.10 11.83 40.58  errors +0.15 +0.25 +0.10 -0.17 +0.58

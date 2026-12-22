@@ -1,4 +1,4 @@
-"""The synthetic scene of Section 8, as a module.
+"""The synthetic scene of Section 9, as a module.
 
 These are the first lines of verify_free_space.py (scene, field of view,
 visible ground E, rigid motions), split out so that verify_scan.py and the

@@ -1,29 +1,44 @@
-dalpha=0.2 deg, drho=0.0 m, d=0.0000 m, accepted returns=76806, h~-h*=+0.000, J_K(z*)=0.000e+00, J_Kd(z*)=0.000e+00
- lev   a[m]   b[deg]   delta[m]  cells   kept  z* in  enclosure  max Lambda
-  0  0.5000  0.2500   0.9515    4096    683  True      5.118   4.250e-02
-  1  0.2500  0.1250   0.4758    5464    766  True      2.553   1.724e-02
-  2  0.1250  0.0625   0.2379    6128    643  True      1.278   8.956e-03
-  3  0.0625  0.0312   0.1189    5144    620  True      0.761   4.764e-03
-  4  0.0312  0.0156   0.0595    4960    813  True      0.566   3.619e-03
- rays used: 31158, evaluations: 25792
- ball |z|_ell <= 0.566: gamma=1.100e-03, c=5.956e-03, gamma/c=0.185, bound of Prop. 8.3(b) at the last level 0.792
-dalpha=0.2 deg, drho=0.05 m, d=0.0924 m, accepted returns=76849, h~-h*=+0.050, J_K(z*)=5.239e-04, J_Kd(z*)=0.000e+00
- lev   a[m]   b[deg]   delta[m]  cells   kept  z* in  enclosure  max Lambda
-  0  0.5000  0.2500   0.9517    4096    726  True      5.411   4.366e-02
-  1  0.2500  0.1250   0.4758    5808    829  True      2.551   1.699e-02
-  2  0.1250  0.0625   0.2379    6632    764  True      1.278   8.639e-03
-  3  0.0625  0.0312   0.1190    6112    843  True      0.676   4.106e-03
-  4  0.0312  0.0156   0.0595    6744   1431  True      0.638   3.655e-03
- rays used: 30687, evaluations: 29392
- ball |z|_ell <= 0.638: gamma=1.754e-03, c=5.958e-03, gamma/c=0.294, bound of Prop. 8.3(b) at the last level 0.908
-dalpha=0.2 deg, drho=0.2 m, d=0.3695 m, accepted returns=76900, h~-h*=+0.200, J_K(z*)=2.096e-03, J_Kd(z*)=0.000e+00
- lev   a[m]   b[deg]   delta[m]  cells   kept  z* in  enclosure  max Lambda
-  0  0.5000  0.2500   0.9521    4096    815  True      5.420   3.962e-02
-  1  0.2500  0.1250   0.4761    6520   1122  True      2.694   1.577e-02
-  2  0.1250  0.0625   0.2380    8976   1361  True      1.582   7.664e-03
-  3  0.0625  0.0312   0.1190   10888   2314  True      1.008   3.789e-03
-  4  0.0312  0.0156   0.0595   18512   6841  True      0.839   3.558e-03
- rays used: 29174, evaluations: 48992
- ball |z|_ell <= 0.839: gamma=5.721e-03, c=5.964e-03, gamma/c=0.959, bound of Prop. 8.3(b) at the last level 1.556
-drho=0.05: scans with J_Kd(z*)>0: 0/100, min J_K(z*)=4.508e-04
-drho=0.2: scans with J_Kd(z*)>0: 0/100, min J_K(z*)=1.889e-03
+drho=0.0 m, tilt=0.0 deg, d(y) median 0.0000 max 0.0000 m, accepted returns=76806, h~-h*=+0.000, J(z*)=0.000e+00, largest depth at z*=0.000
+ lev   a[m]   b[deg]   cells   kept  z* in  enclosure
+  0  2.0000  1.0000    2880      7  True      3.481
+  1  1.0000  0.5000      56      9  True      3.256
+  2  0.5000  0.2500      72      7  True      1.480
+  3  0.2500  0.1250      56     11  True      0.769
+  4  0.1250  0.0625      88     15  True      0.493
+  5  0.0625  0.0312     120     30  True      0.268
+  6  0.0312  0.0156     240     88  True      0.215
+ evaluations: 3512; gamma=1.579e-03, c=5.944e-03, bound of Prop. 8.3(c) at the last level 0.266
+drho=0.05 m, tilt=0.0 deg, d(y) median 0.0745 max 0.0924 m, accepted returns=76849, h~-h*=+0.050, J(z*)=5.239e-04, largest depth at z*=0.011
+ lev   a[m]   b[deg]   cells   kept  z* in  enclosure
+  0  2.0000  1.0000    2880      7  True      3.481
+  1  1.0000  0.5000      56      9  True      3.256
+  2  0.5000  0.2500      72      9  True      1.480
+  3  0.2500  0.1250      72      7  True      0.452
+  4  0.1250  0.0625      56     21  True      0.427
+  5  0.0625  0.0312     168     40  True      0.270
+  6  0.0312  0.0156     320    114  True      0.192
+ evaluations: 3624; gamma=1.540e-03, c=5.944e-03, bound of Prop. 8.3(c) at the last level 0.259
+drho=0.2 m, tilt=0.0 deg, d(y) median 0.2981 max 0.3695 m, accepted returns=76900, h~-h*=+0.200, J(z*)=2.096e-03, largest depth at z*=0.149
+ lev   a[m]   b[deg]   cells   kept  z* in  enclosure
+  0  2.0000  1.0000    2880      7  True      3.481
+  1  1.0000  0.5000      56     10  True      3.256
+  2  0.5000  0.2500      80     11  True      1.840
+  3  0.2500  0.1250      88     14  True      0.990
+  4  0.1250  0.0625     112     36  True      0.501
+  5  0.0625  0.0312     288     93  True      0.287
+  6  0.0312  0.0156     744    328  True      0.251
+ evaluations: 4248; gamma=2.731e-03, c=5.946e-03, bound of Prop. 8.3(c) at the last level 0.459
+drho=0.05 m, tilt=0.1 deg, d(y) median 0.5955 max 0.6885 m, accepted returns=76891, h~-h*=+0.137, J(z*)=1.218e-03, largest depth at z*=0.129
+ lev   a[m]   b[deg]   cells   kept  z* in  enclosure
+  0  2.0000  1.0000    2880      8  True      6.150
+  1  1.0000  0.5000      64     17  True      3.270
+  2  0.5000  0.2500     136     25  True      1.855
+  3  0.2500  0.1250     200     75  True      1.391
+  4  0.1250  0.0625     600    251  True      0.842
+  5  0.0625  0.0312    2008   1322  True      0.835
+  6  0.0312  0.0156   10576   7997  True      0.748
+ evaluations: 16464; gamma=7.731e-03, c=5.961e-03, bound of Prop. 8.3(c) at the last level 1.297
+drho=0.05, tilt=0.0: scans with a return deeper than d(y) at z*: 0/100, largest depth/d(y) 0.41
+drho=0.2, tilt=0.0: scans with a return deeper than d(y) at z*: 0/100, largest depth/d(y) 0.75
+drho=0.05, tilt=0.1: scans with a return deeper than d(y) at z*: 0/100, largest depth/d(y) 0.51
+drho=0.05 without the 43 false returns: enclosure at the last level 0.297

@@ -1,5 +1,5 @@
 """Figure 2: the data set Y in the plane of bearings for two nearby positions,
-the true one p* of Section 8 and p' = p* + (6, 0) m, same altitude and yaw.
+the true one p* of Section 9 and p' = p* + (6, 0) m, same altitude and yaw.
 Each bearing is coloured by what its ray meets first; dashed, the footprint
 images (K - p)/h*.  In the right panel the thin black curve is the boundary of
 Y at p*, for comparison."""
@@ -108,7 +108,7 @@ fig.tight_layout(rect=(0, 0.08, 1, 1))
 fig.savefig("fig_Y2.pdf"); fig.savefig("fig_Y2.png", dpi=140)
 
 # J(p', h*, phi*) exactly on polygons: area of the observed ground translated by
-# p' - p*, inside the footprints, divided by h*^2 (Section 8, text before Fig. 2)
+# p' - p*, inside the footprints, divided by h*^2 (Section 9, text before Fig. 2)
 from shapely import affinity
 Jp = affinity.translate(E, *SHIFT).intersection(K).area
 print(f"J(p', h*, phi*) = {Jp / H_STAR**2:.4e}  ({Jp:.1f} m^2 of observed ground)")

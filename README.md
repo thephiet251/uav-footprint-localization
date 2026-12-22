@@ -7,11 +7,13 @@ Supplementary code for the paper
 
 ## Contents
 
-- `numerics/verify_free_space.py` — the synthetic scene of Section 8 and every
-  number quoted there except Table 4 (output in `numerics/results.txt`).
+- `numerics/verify_free_space.py` — the synthetic scene of Section 9 and every
+  number quoted there except Tables 4 and 5 (output in `numerics/results.txt`).
 - `numerics/verify_scan.py` — Table 4, discrete scans with bounded range noise
   (output in `numerics/results_scan.txt`); it imports the scene from
   `numerics/scene.py`, the first part of `verify_free_space.py` as a module.
+- `numerics/certify_bnb.py` — Table 5, the certified branch and bound (Algorithm 1) with eroded
+  footprints (output in `numerics/results_bnb.txt`, about 30 minutes).
 - `numerics/make_frames.py` — Figure 1 (frames and angles);
   `numerics/make_fig_Y2.py` — Figure 2 (the data $Y$ in the plane of bearings, with the
   heights and the contact set) and the value $J(p',h^*,\varphi^*)$ quoted before it;
@@ -28,6 +30,7 @@ pip install numpy scipy shapely matplotlib
 cd numerics
 python verify_free_space.py > results.txt
 python verify_scan.py > results_scan.txt
+python certify_bnb.py > results_bnb.txt
 python make_figure.py
 python make_frames.py
 python make_fig_Y2.py

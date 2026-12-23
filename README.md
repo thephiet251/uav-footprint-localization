@@ -21,7 +21,7 @@ Supplementary code for the paper
   heights and the contact set) and the value $J(p',h^*,\varphi^*)$ quoted before it;
   `numerics/make_figure.py` — a top view of the test scene (not in the paper).
 - `lean/` — Lean 4 / Mathlib formalisation of the geometric, algebraic and
-  one-dimensional parts of the proofs (48 theorems, no `sorry`); see
+  one-dimensional parts of the proofs, and of Section 8 (74 theorems, no `sorry`); see
   `lean/README.md` for the correspondence with the statements of the paper and
   for what is not formalised.
 
